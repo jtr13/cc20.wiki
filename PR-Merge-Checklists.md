@@ -1,11 +1,11 @@
 ## 1. The PR was submitted from a **non-master** branch.
 
 <img src="https://github.com/sallytt22/myrepo/blob/main/1.png" width="700">
-<br/><br/><br/>
+<br/><br/>
 If The PR was submitted from the master branch, you can link to this explanation of what to do to fix it:
 
 https://edav.info/github#fixing-mistakes
-
+<br/><br/>
 <img src="https://github.com/sallytt22/myrepo/blob/main/2.png" width="800">
 
 
