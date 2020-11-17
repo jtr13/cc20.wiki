@@ -1,3 +1,3 @@
 Welcome to the cc20 wiki!
 
-# 1. [Tutorial - PR Merge](https://github.com/jtr13/cc20.wiki.git)
+# 1. [Tutorial - PR Merge](https://github.com/jtr13/cc20/wiki/Tutorial:-PR-Merge)
