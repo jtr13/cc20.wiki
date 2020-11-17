@@ -12,7 +12,13 @@ https://edav.info/github#fixing-mistakes
 
 
 ## 2. Access contributors' branch
-### (a) Check `.Rmd` file format
+### (i) Check `.Rmd` file format
+
+### (ii) 
+
+### (iii) 
+
+
 
 ## 3.
 
