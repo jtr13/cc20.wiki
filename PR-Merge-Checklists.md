@@ -1,4 +1,4 @@
-## 1. PR submitted from a `non-master` branch
+## 1. PR submitted from a non-master branch
 
 <img src="https://github.com/sallytt22/myrepo/blob/main/1.png" width="800">
 <br/><br/>
