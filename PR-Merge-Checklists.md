@@ -12,6 +12,11 @@ https://edav.info/github#fixing-mistakes
 
 
 ## 2. Access contributors' branch
+<img src="https://github.com/sallytt22/myrepo/blob/main/3.png" width="800">
+<br/><br/>
+<img src="https://github.com/sallytt22/myrepo/blob/main/4.png" width="800">
+<br/><br/>
+
 ### (i) Check `.Rmd` file format
 
 ### (ii) 
