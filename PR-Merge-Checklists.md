@@ -32,7 +32,7 @@ https://edav.info/github#fixing-mistakes.
 - The first line starts with a **single hashtag `#`**, followed by a **single whitespace**, and then the title.
 - If contributors have included a setup chunk in `.Rmd` file, please notify them to remove the label setup in the chunk 
 <br/>i.e. use `{r, include=FALSE}` instead of `{r setup, include=FALSE}`.
-<br/>[See sample `.Rmd` file](https://github.com/jtr13/cc20/blob/master/sample_project.Rmd)
+<br/>[See sample .Rmd file](https://github.com/jtr13/cc20/blob/master/sample_project.Rmd)
 
 
 ### 2.3 Check additional resources
