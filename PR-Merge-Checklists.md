@@ -75,7 +75,7 @@ After you finish all the checks and get the qualified files, we can merge the `b
 <br/><br/>
 <br/>Figure source: https://docs.github.com/assets/images/help/pull_requests/view-merge-conflict-with-markers.png
 <br/>To resolve the conflicts, you only need to change the files with conflicts to the version that you want.
-<br/>
+
 - Leave comments.
 <br/>Don't forget to leave comments for congratulations 🎉
 <br/> 
