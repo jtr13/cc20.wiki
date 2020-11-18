@@ -49,10 +49,10 @@ https://edav.info/github#fixing-mistakes.
 
 ## 3. Update `_bookdown.yml`
 
-### 3.1 Add chapter to `_bookdown.yml` in branch
+### 3.1 Add chapter to `_bookdown.yml` in contributors' `branch`
 
 
-### 3.2 Merge `jtr13:master` into contributors' `branch` (Conflicts may occur)
+### 3.2 Merge `jtr13:master` into `branch` (Conflicts may occur)
 
 ### 3.3 Resolve conflicts
 
