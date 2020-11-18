@@ -27,11 +27,16 @@ https://edav.info/github#fixing-mistakes.
 
 ### 2.2 Check `.Rmd` file format 
 - Each group can only submit ONE `Rmd` file.
-- Project name should be words only and joined with underscores, no white space. All letters must be lowercase.
+- The .rmd file should be put into the root directory on the branch. 
+<img src="https://github.com/tracy3057/cc20_wiki/blob/master/IntroRMD_1.png" width="800">
+<br/><br/>
+- Project name should be the same as the root directory name on the branch, and should be words only and joined with underscores, no white space. All letters must be lowercase.
 - No YAML header including the --- line.
+- The second line should be blank, followed by your name(s).
 - The first line starts with a **single hashtag `#`**, followed by a **single whitespace**, and then the title.
 - If contributors have included a setup chunk in `.Rmd` file, please notify them to remove the label setup in the chunk 
 <br/>i.e. use `{r, include=FALSE}` instead of `{r setup, include=FALSE}`.
+
 <br/>[See sample `.Rmd`](https://github.com/jtr13/cc20/blob/master/sample_project.Rmd)
 
 
