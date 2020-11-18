@@ -1,3 +1,5 @@
+# PR Merge Checklist
+
 ## 1.  PR submitted from a non-master branch
 
 <img src="https://github.com/sallytt22/myrepo/blob/main/1.png" width="800">
@@ -27,7 +29,11 @@ https://edav.info/github#fixing-mistakes.
 <br/>i.e. use `{r, include=FALSE}` instead of `{r setup, include=FALSE}`.
 <br/>[See sample `.Rmd` file](https://github.com/jtr13/cc20/blob/master/sample_project.Rmd)
 
+
 ### (ii) Check additional resources
+- All the additional resources should be put in resources/<project_name>/ only.
+- Remind contributors of a possibility of path change in their .rmd files when resources/<project_name>/ is created.
+
 
 ### (iii) 
 
