@@ -44,9 +44,21 @@ https://edav.info/github#fixing-mistakes.
 - Instruction cited from [cc19-Wiki](https://github.com/jtr13/cc19/wiki/Tutorial-for-maintainers) **2.2.1 Request a change**
 
 
-<br/>
 
-## 3. Add chapter to `_bookdown.yml`
+<br/> 
+
+## 3. Update `_bookdown.yml`
+
+### 3.1 Add chapter to `_bookdown.yml` in branch
 
 
+### 3.2 Merge jtr13:master into the branch (conflicts occurs)
+
+### 3.3 Resolve conflicts
+
+
+
+<br/> 
+
+## 4. Merge the pull request and leave a comment
 
