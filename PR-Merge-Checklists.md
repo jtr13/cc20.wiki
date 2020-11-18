@@ -1,4 +1,6 @@
-## 1.  PR submitted from a non-master branch
+## 1. Check branch
+
+The PR should be submitted from a **non-master** branch.
 
 <img src="https://github.com/sallytt22/myrepo/blob/main/1.png" width="800">
 <br/><br/>
@@ -35,7 +37,8 @@ https://edav.info/github#fixing-mistakes.
 - Remind contributors of a possibility of path change in their .rmd files when resources/<project_name>/ is created.
 
 
-### 2.4 Request a change if `Rmd` file is INVALID (Cited from [cc19-Wiki](https://github.com/jtr13/cc19/wiki/Tutorial-for-maintainers))
+### 2.4 Request a change if `.Rmd` file is invalid
+- Instruction cited from [cc19-Wiki-2.2](https://github.com/jtr13/cc19/wiki/Tutorial-for-maintainers))
 
 
 
