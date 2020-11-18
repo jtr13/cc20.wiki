@@ -13,8 +13,9 @@ https://edav.info/github#fixing-mistakes.
 
 
 
-
 ## 2. Check `.Rmd` file
+
+
 
 ###  2.1 Access contributors' branch
 <img src="https://github.com/sallytt22/myrepo/blob/main/3.png" width="800">
@@ -42,7 +43,7 @@ https://edav.info/github#fixing-mistakes.
 
 
 
-## 3.
+## 3. Add chapter to `_bookdown.yml`
 
 
 
