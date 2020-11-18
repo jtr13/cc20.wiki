@@ -1,10 +1,10 @@
 ## 1. Check branch
 
-The PR should be submitted from a **non-master** branch.
+PR should be submitted from a **non-master** branch.
 
 <img src="https://github.com/sallytt22/myrepo/blob/main/1.png" width="800">
 <br/><br/>
-If the PR was submitted from the master branch, you can link to this explanation of what to do to fix it: 
+If PR was submitted from **master** branch, you can link to this explanation of what to do to fix it: 
 
 https://edav.info/github#fixing-mistakes.
 
