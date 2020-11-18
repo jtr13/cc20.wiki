@@ -37,19 +37,16 @@ https://edav.info/github#fixing-mistakes.
 - The first line starts with a **single hashtag `#`**, followed by a **single whitespace**, and then the title.
 - If contributors have included a setup chunk in `.Rmd` file, please notify them to remove the label setup in the chunk.
 <br/>i.e. use `{r, include=FALSE}` instead of `{r setup, include=FALSE}`.
-
 <br/>[See sample `.Rmd`](https://github.com/jtr13/cc20/blob/master/sample_project.Rmd)
 
 
 ### 2.3 Check additional resources
 - All the additional resources should be put in resources/<project_name>/ only.
 - Remind contributors of a possibility of path change in their .rmd files when `resources/<project_name>/` is created.
-<br/>i.e. the reference path should be in this format: ![Test Photo](resources/sample_project/election.jpg)
+<br/>i.e. the reference path should be in this format: `![Test Photo](resources/sample_project/election.jpg)`
 
 ### 2.4 Request a change if `.Rmd` file is invalid
 - Instruction cited from [cc19-Wiki](https://github.com/jtr13/cc19/wiki/Tutorial-for-maintainers) **2.2.1 Request a change**
-
-
 
 <br/> 
 
@@ -59,9 +56,10 @@ https://edav.info/github#fixing-mistakes.
 - Go back to pull request in jtr13/cc20.
 - Open the `_bookdown.yml` file.
 - Add the names of `.rmd` file after rmd_files.
-<br/>i.e. rmd_files['file1.rmd','file2.rmd']
+<br/>i.e. `rmd_files['file1.rmd','file2.rmd']`
 <img src="https://github.com/tracy3057/cc20_wiki/blob/master/yml_1.png" width="800">
 <br/><br/>
+
 - Save the edited version.
 
 ### 3.2 Add chapter names to `.rmd` for every first article of each chapter
@@ -77,6 +75,7 @@ After you finish all the checks and get the qualified files, we can merge the `b
 <br/><br/>
 <br/>Figure source: https://docs.github.com/assets/images/help/pull_requests/view-merge-conflict-with-markers.png
 <br/>To resolve the conflicts, you only need to change the files with conflicts to the version that you want.
+
 - Leave comments.
 <br/>Don't forget to leave comments for congratulations 🎉
 <br/> 
