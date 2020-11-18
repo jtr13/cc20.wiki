@@ -13,7 +13,8 @@ https://edav.info/github#fixing-mistakes.
 
 
 
-<br/><br/>
+<br/>
+
 ## 2. Check `.Rmd` file
 
 
