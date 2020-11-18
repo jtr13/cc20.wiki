@@ -1,23 +1,24 @@
-## 1. PR submitted from a non-master branch
+## 1.  PR submitted from a non-master branch
 
 <img src="https://github.com/sallytt22/myrepo/blob/main/1.png" width="800">
 <br/><br/>
-If The PR was submitted from the master branch, you can link to this explanation of what to do to fix it:
+If The PR was submitted from the master branch, you can link to this explanation of what to do to fix it: 
 
-https://edav.info/github#fixing-mistakes
-<br/><br/>
+https://edav.info/github#fixing-mistakes.
+
+<br/>
 <img src="https://github.com/sallytt22/myrepo/blob/main/2.png" width="800">
 
 
 
 
-## 2. Access contributors' branch
+## 2.  Access contributors' branch
 <img src="https://github.com/sallytt22/myrepo/blob/main/3.png" width="800">
 <br/><br/>
 <img src="https://github.com/sallytt22/myrepo/blob/main/4.png" width="800">
 <br/><br/>
 
-### (i) Check `.Rmd` file format 
+### (i)  Check `.Rmd` file format 
 - Each group can only submit ONE Rmd file.
 - Project name should be words only and joined with underscores, no white space. All letters must be lowercase.
 - No YAML header including the --- line.
@@ -26,7 +27,7 @@ https://edav.info/github#fixing-mistakes
 <br/>i.e. use `{r, include=FALSE}` instead of `{r setup, include=FALSE}`.
 <br/>[See sample `.Rmd` file](https://github.com/jtr13/cc20/blob/master/sample_project.Rmd)
 
-### (ii) 
+### (ii) Check additional resources
 
 ### (iii) 
 
