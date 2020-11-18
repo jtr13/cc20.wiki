@@ -19,7 +19,7 @@ https://edav.info/github#fixing-mistakes.
 
 
 
-###  2.1 Access contributors' branch
+###  2.1 Access PR's branch
 <img src="https://github.com/sallytt22/myrepo/blob/main/3.png" width="800">
 <br/><br/>
 <img src="https://github.com/sallytt22/myrepo/blob/main/4.png" width="800">
@@ -49,7 +49,7 @@ https://edav.info/github#fixing-mistakes.
 
 ## 3. Update `_bookdown.yml`
 
-### 3.1 Add chapter to `_bookdown.yml` in contributors' `branch`
+### 3.1 Add chapter to `_bookdown.yml` in PR's `branch`
 
 
 ### 3.2 Merge `jtr13:master` into `branch` (Conflicts may occur)
