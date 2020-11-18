@@ -35,7 +35,7 @@ https://edav.info/github#fixing-mistakes.
 - Remind contributors of a possibility of path change in their .rmd files when resources/<project_name>/ is created.
 
 
-### 2.4 
+### 2.4 Request a change (Cited from cc19-Wiki)
 
 
 
