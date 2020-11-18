@@ -12,14 +12,16 @@ https://edav.info/github#fixing-mistakes.
 
 
 
-## 2.  Access contributors' branch
+## 2. Check `.Rmd` file
+
+###  2.1 Access contributors' branch
 <img src="https://github.com/sallytt22/myrepo/blob/main/3.png" width="800">
 <br/><br/>
 <img src="https://github.com/sallytt22/myrepo/blob/main/4.png" width="800">
 <br/><br/>
 
-### (i)  Check `.Rmd` file format 
-- Each group can only submit ONE Rmd file.
+### 2.2 Check `.Rmd` file format 
+- Each group can only submit ONE `Rmd` file.
 - Project name should be words only and joined with underscores, no white space. All letters must be lowercase.
 - No YAML header including the --- line.
 - The first line starts with a **single hashtag `#`**, followed by a **single whitespace**, and then the title.
@@ -28,12 +30,12 @@ https://edav.info/github#fixing-mistakes.
 <br/>[See sample `.Rmd` file](https://github.com/jtr13/cc20/blob/master/sample_project.Rmd)
 
 
-### (ii) Check additional resources
+### 2.3 Check additional resources
 - All the additional resources should be put in resources/<project_name>/ only.
 - Remind contributors of a possibility of path change in their .rmd files when resources/<project_name>/ is created.
 
 
-### (iii) 
+### 2.4 
 
 
 
