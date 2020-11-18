@@ -54,7 +54,7 @@ https://edav.info/github#fixing-mistakes.
 ## 3. Update `_bookdown.yml`
 
 ### 3.1 Add files names to `_bookdown.yml` in PR's `branch`
-- Go back to the pull request page in [jtr13/cc20](https://github.com/jtr13/cc20).
+- Go back to Pull Requests page in [jtr13/cc20](https://github.com/jtr13/cc20).
 - Open the `_bookdown.yml` file.
 - Add the names of `.rmd` file after rmd_files.
 <br/>i.e. `rmd_files['file1.rmd','file2.rmd']`
@@ -82,7 +82,7 @@ There are two more things we need to do for merging the `branch`.
 
 ### 4.2 Merge PR and Leave comments.
 
-Now comes the final step. We go back to the pull request page in [jtr13/cc20](https://github.com/jtr13/cc20) again.
+Now comes the final step. We go back to Pull Requests page in [jtr13/cc20](https://github.com/jtr13/cc20) again.
 <br/> Leave comments for congratulations 🎉 and then click on the green button for merge.
 <br/> 
 
