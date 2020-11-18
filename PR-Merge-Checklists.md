@@ -37,7 +37,7 @@ https://edav.info/github#fixing-mistakes.
 
 ### 2.3 Check additional resources
 - All the additional resources should be put in resources/<project_name>/ only.
-- Remind contributors of a possibility of path change in their .rmd files when resources/<project_name>/ is created.
+- Remind contributors of a possibility of path change in their .rmd files when `resources/<project_name>/` is created.
 
 
 ### 2.4 Request a change if `.Rmd` file is invalid
