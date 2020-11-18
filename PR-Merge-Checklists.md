@@ -38,7 +38,7 @@ https://edav.info/github#fixing-mistakes.
 
 
 ### 2.4 Request a change if `.Rmd` file is invalid
-- Instruction cited from [cc19-Wiki-2.2 Response](https://github.com/jtr13/cc19/wiki/Tutorial-for-maintainers))
+- Instruction cited from [cc19-Wiki](https://github.com/jtr13/cc19/wiki/Tutorial-for-maintainers) **2.2.1 Request a change**
 
 
 
