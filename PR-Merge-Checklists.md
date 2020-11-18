@@ -3,8 +3,9 @@
 PR should be submitted from a **non-master** branch.
 
 <img src="https://github.com/sallytt22/myrepo/blob/main/1.png" width="800">
-<br/><br/>
-If PR was submitted from **master** branch, you can link to this explanation of what to do to fix it: 
+<br/>
+
+If PR was submitted from the **master** branch, you can link to this explanation of what to do to fix it: 
 
 https://edav.info/github#fixing-mistakes.
 
@@ -53,7 +54,7 @@ https://edav.info/github#fixing-mistakes.
 ## 3. Update `_bookdown.yml`
 
 ### 3.1 Add files names to `_bookdown.yml` in PR's `branch`
-- Go back to pull request in jtr13/cc20.
+- Go back to the pull request page in [jtr13/cc20](https://github.com/jtr13/cc20).
 - Open the `_bookdown.yml` file.
 - Add the names of `.rmd` file after rmd_files.
 <br/>i.e. `rmd_files['file1.rmd','file2.rmd']`
@@ -62,22 +63,27 @@ https://edav.info/github#fixing-mistakes.
 
 - Save the edited version.
 
-### 3.2 Add chapter names to `.rmd` for every first article of each chapter
+### 3.2 Add chapter names to `.rmd` for every first article in each chapter (Chapter Organization)
 For every first article of each chapter, you need to add the chapter name on the top of the `.rmd` file, then propose changes. The example is like this.
 <img src="https://github.com/tracy3057/cc20_wiki/blob/master/chap_1.png" width="800">
 <br/><br/>
 
-## 4 Merge `branch` into `jtr13:master` and Resolve conflicts
-After you finish all the checks and get the qualified files, we can merge the `branch` to `jtr13:master`. There are two more things we need to do for merging the `branch`.
-- Resolve conflicts.
+## 4 Merge `branch` into `jtr13:master` and resolve conflicts
+After you finish all the checks and get the qualified files, we can merge the `branch` to `jtr13:master`. 
+
+There are two more things we need to do for merging the `branch`.
+
+### 4.1 Resolve conflicts.
 <br/>When there are conflicts between files in `jtr13:master` and `branch`, conflicts will occur. The conflicts look like this.
 <img src="https://docs.github.com/assets/images/help/pull_requests/view-merge-conflict-with-markers.png" width="800">
 <br/><br/>
 <br/>Figure source: https://docs.github.com/assets/images/help/pull_requests/view-merge-conflict-with-markers.png
-<br/>To resolve the conflicts, you only need to change the files with conflicts to the version that you want.
+<br/>To resolve the conflicts, you just need to **delete** the lines with `<<<<<<< xxxx`, `=======` and `>>>>>>>> master`.
 
-- Leave comments.
-<br/>Don't forget to leave comments for congratulations 🎉
+### 4.2 Merge PR and Leave comments.
+
+Now comes the final step. We go back to the pull request page in [jtr13/cc20](https://github.com/jtr13/cc20) again.
+<br/> Leave comments for congratulations 🎉 and then click on the green button for merge.
 <br/> 
 
 
