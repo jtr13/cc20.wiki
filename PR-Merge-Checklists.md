@@ -17,14 +17,14 @@ https://edav.info/github#fixing-mistakes
 <img src="https://github.com/sallytt22/myrepo/blob/main/4.png" width="800">
 <br/><br/>
 
-### (i) Check `.Rmd` file format
+### (i) Check `.Rmd` file format 
 - Each group can only submit ONE Rmd file.
 - Project name should be words only and joined with underscores, no white space. All letters must be lowercase.
 - No YAML header including the --- line.
 - The first line starts with a **single hashtag `#`**, followed by a **single whitespace**, and then the title.
 - If contributors have included a setup chunk in `.Rmd` file, please notify them to remove the label setup in the chunk 
 <br/>i.e. use `{r, include=FALSE}` instead of `{r setup, include=FALSE}`.
-
+<br/>[See sample `.Rmd` file](https://github.com/jtr13/cc20/blob/master/sample_project.Rmd)
 
 ### (ii) 
 
