@@ -4,7 +4,7 @@ The PR should be submitted from a **non-master** branch.
 
 <img src="https://github.com/sallytt22/myrepo/blob/main/1.png" width="800">
 <br/><br/>
-If The PR was submitted from the master branch, you can link to this explanation of what to do to fix it: 
+If the PR was submitted from the master branch, you can link to this explanation of what to do to fix it: 
 
 https://edav.info/github#fixing-mistakes.
 
@@ -60,5 +60,5 @@ https://edav.info/github#fixing-mistakes.
 
 <br/> 
 
-## 4. Merge the pull request and leave a comment
+## 4. Merge PR and leave a comment
 
